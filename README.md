@@ -37,7 +37,8 @@ Termose is a compositional command-line interface. It aims to reduce the mental 
   ;; Optional
   ;; (termose-prefix "\\")        ; what starts an option: \gpu
   ;; (termose-auto-popup t)       ; typing \ pops up the option list
-  ;; (termose-display-action '((display-buffer-at-bottom) (window-height . 6))))
+  ;; (termose-display-action '((display-buffer-at-bottom) (window-height . 6)))
+  )
 ```
 
 ## Persistent Termose History
